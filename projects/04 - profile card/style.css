@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  color: #ebdbb2;
+  background-color: #282828;
+  font-family: monospace;
+}
+.container {
+  width: 600px;
+  height: 380px;
+  background-color: #0c0c0c73;
+  margin: 200px auto;
+  position: relative;
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px, rgba(0, 0, 0, 0.3) 0px 1px 3px -1px;
+}
+.card{
+  width: 220px;
+  height: 100%;
+  position: absolute;
+  left: 25px;
+  bottom: 30px;
+  background-color: #edb42f;
+  padding: 5px;
+}
+.pic{
+  width: 100%;
+}
+i{
+  font-size: 20px;
+}
+.card p{
+  font-size: 18px;
+  margin: 11px 0;
+  color: #282828;
+  background-color: #ebdbb2;
+  padding: 2px 3px;
+  cursor :pointer;
+}
+.bio{
+  width: 300px;
+  position: absolute;
+  right: 30px;
+  top: 30px;
+  font-size: x-large;
+  text-align: justify;
+}
